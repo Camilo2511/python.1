@@ -1,0 +1,6 @@
+precio = float(input("digite el precio: "))
+
+descuento = precio * 0.19
+precio_final = precio - descuento
+
+print(f"el precio final es ${precio_final:.2f}")
